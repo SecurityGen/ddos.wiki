@@ -33,7 +33,7 @@ Operational Security
 
 End-User Education
 
-SecGen: Enabling Secure and Flourishing Growth in the Cyber Security Landscape of Telecommunications
+SecurityGen: Enabling Secure and Flourishing Growth in the Cyber Security Landscape of Telecommunications
 
 **What is cyber security in telecom?**
 
@@ -103,8 +103,8 @@ There must be both external and internal safeguards, such as locks and alarms, a
 
 Training programmes, awareness campaigns, and constant communication are all part of this effort to equip users to recognise and effectively respond to security hazards like phishing, social engineering, and weak passwords.
 
-**SecGen: Enabling Secure and Flourishing Growth in the Cyber Security Landscape of Telecommunications**
+**SecurityGen: Enabling Secure and Flourishing Growth in the Cyber Security Landscape of Telecommunications**
 
-When it comes to cyber security for telecoms, SecGen is without peer. SecGen has been at the forefront of creating strategies to improve the safety and performance of mobile networks by addressing the unique problems faced by network operators. 
+When it comes to cyber security for telecoms, SecurityGen is without peer. [Securitygen](https://secgen.com/) has been at the forefront of creating strategies to improve the safety and performance of mobile networks by addressing the unique problems faced by network operators. 
 
-SecGen ensures that firms can expand without jeopardising their security by placing equal emphasis on both growth and protection. SecGen takes a holistic approach to mobile network security and optimisation, systematically identifying and rectifying weaknesses to prevent their exploitation.
+SecurityGen ensures that firms can expand without jeopardising their security by placing equal emphasis on both growth and protection. SecurityGen takes a holistic approach to mobile network security and optimisation, systematically identifying and rectifying weaknesses to prevent their exploitation.
